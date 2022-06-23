@@ -6,7 +6,7 @@
 /trackadmin - `epicicetrack.trackadmin`   
 /boatkill - `epicicetrack.boatkill`        
 
-### Commands for backend by other plugins
+### Commands for use by other plugins on the backend
 /trackstart - `epicicetrack.trackstart`     
 /trackstop - `epicicetrack.trackstop`      
 /trackcheckpoint - `epicicetrack.trackcheckpoint`    
